@@ -1,0 +1,140 @@
+{
+  "version": "2026-02-15-kb-v3",
+  "base_path": "knowledge_base",
+  "strategy": "manifest-driven-fetch",
+  "last_updated": "2026-02-15",
+  "files": [
+    {
+      "name": "01_getting_started.md",
+      "priority": 1,
+      "tags": ["onboarding", "quickstart", "first-steps", "new-user"],
+      "description": "Guide for new users - first sermon upload to first content generation"
+    },
+    {
+      "name": "02_plans_and_pricing.md",
+      "priority": 2,
+      "tags": ["billing", "points", "plans", "pricing", "subscription"],
+      "description": "Complete pricing, points allocation, and billing details"
+    },
+    {
+      "name": "03_sermon_upload.md",
+      "priority": 3,
+      "tags": ["upload", "transcription", "video", "audio", "transcript", "pdf"],
+      "description": "How to upload sermons and understanding transcription"
+    },
+    {
+      "name": "04_moments_and_clips.md",
+      "priority": 4,
+      "tags": ["moments", "clips", "viral", "short-form", "reels", "tiktok"],
+      "description": "Creating viral moments and social media clips"
+    },
+    {
+      "name": "05_content_tools.md",
+      "priority": 5,
+      "tags": ["blog", "newsletter", "devotional", "social", "content", "generation"],
+      "description": "Written content generation tools"
+    },
+    {
+      "name": "06_book_generator.md",
+      "priority": 6,
+      "tags": ["book", "publishing", "manuscript", "chapters"],
+      "description": "Full and Lite book generation"
+    },
+    {
+      "name": "07_subtitles_and_audiograms.md",
+      "priority": 7,
+      "tags": ["subtitles", "captions", "audiogram", "podcast", "audio"],
+      "description": "Subtitles, captions, and audiogram tools"
+    },
+    {
+      "name": "08_visual_cues_and_images.md",
+      "priority": 8,
+      "tags": ["visual-cues", "thumbnails", "images", "frames"],
+      "description": "Visual cue extraction and image tools"
+    },
+    {
+      "name": "09_translation.md",
+      "priority": 9,
+      "tags": ["translation", "languages", "multilingual"],
+      "description": "Translation features and supported languages"
+    },
+    {
+      "name": "10_content_calendar.md",
+      "priority": 10,
+      "tags": ["calendar", "scheduling", "planning", "week-content"],
+      "description": "Content calendar and one-week content planning"
+    },
+    {
+      "name": "11_export_and_sharing.md",
+      "priority": 11,
+      "tags": ["export", "share", "download", "collaboration"],
+      "description": "Export packs, shareable links, and collaboration"
+    },
+    {
+      "name": "12_account_and_settings.md",
+      "priority": 12,
+      "tags": ["account", "settings", "profile", "preferences"],
+      "description": "Account management and settings"
+    },
+    {
+      "name": "13_troubleshooting.md",
+      "priority": 13,
+      "tags": ["errors", "issues", "problems", "help", "fix"],
+      "description": "Common problems and solutions"
+    },
+    {
+      "name": "14_chatbot_playbook.md",
+      "priority": 14,
+      "tags": ["assistant", "behavior", "ai", "chatbot"],
+      "description": "How the AI assistant behaves and helps users"
+    },
+    {
+      "name": "15_support_escalation.md",
+      "priority": 15,
+      "tags": ["support", "escalation", "human-help", "contact"],
+      "description": "When and how to escalate to human support"
+    }
+  ],
+  "keyword_index": {
+    "points": ["02_plans_and_pricing.md"],
+    "pricing": ["02_plans_and_pricing.md"],
+    "billing": ["02_plans_and_pricing.md", "12_account_and_settings.md"],
+    "upload": ["03_sermon_upload.md"],
+    "transcription": ["03_sermon_upload.md"],
+    "transcribe": ["03_sermon_upload.md"],
+    "moments": ["04_moments_and_clips.md"],
+    "clips": ["04_moments_and_clips.md"],
+    "viral": ["04_moments_and_clips.md"],
+    "reels": ["04_moments_and_clips.md"],
+    "tiktok": ["04_moments_and_clips.md"],
+    "blog": ["05_content_tools.md"],
+    "newsletter": ["05_content_tools.md"],
+    "devotional": ["05_content_tools.md"],
+    "social": ["05_content_tools.md", "04_moments_and_clips.md"],
+    "book": ["06_book_generator.md"],
+    "publishing": ["06_book_generator.md"],
+    "subtitles": ["07_subtitles_and_audiograms.md"],
+    "captions": ["07_subtitles_and_audiograms.md"],
+    "audiogram": ["07_subtitles_and_audiograms.md"],
+    "podcast": ["07_subtitles_and_audiograms.md"],
+    "visual cues": ["08_visual_cues_and_images.md"],
+    "thumbnail": ["08_visual_cues_and_images.md"],
+    "translate": ["09_translation.md"],
+    "translation": ["09_translation.md"],
+    "calendar": ["10_content_calendar.md"],
+    "schedule": ["10_content_calendar.md"],
+    "export": ["11_export_and_sharing.md"],
+    "share": ["11_export_and_sharing.md"],
+    "download": ["11_export_and_sharing.md"],
+    "account": ["12_account_and_settings.md"],
+    "settings": ["12_account_and_settings.md"],
+    "error": ["13_troubleshooting.md"],
+    "problem": ["13_troubleshooting.md"],
+    "not working": ["13_troubleshooting.md"],
+    "failed": ["13_troubleshooting.md"],
+    "help": ["14_chatbot_playbook.md", "15_support_escalation.md"],
+    "support": ["15_support_escalation.md"],
+    "human": ["15_support_escalation.md"],
+    "contact": ["15_support_escalation.md"]
+  }
+}
