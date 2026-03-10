@@ -65,6 +65,42 @@ Create a comprehensive export:
 - Organized folder structure
 - Ready for archive or sharing
 
+## Shareable Pages
+
+Shareable Pages let you publish a sermon-centered collection that people can open without logging in.
+
+### What a Shareable Page Can Include
+
+- Sermon-linked written content
+- Carousels
+- Devotionals
+- Blog posts
+- Newsletters
+- Other generated assets you choose to include
+
+### Creating a Shareable Page From a Sermon
+
+1. Open the sermon
+2. Go to the share/export area
+3. Choose **Create Shareable Page**
+4. Pick which generated items to include
+5. Set the page title
+6. Choose whether to keep it public or protect it with a password
+7. Create the page and copy the share link
+
+### What Happens After You Create It
+
+- Vessel creates a public page for that sermon collection
+- You get a shareable link you can send to your team or audience
+- The page tracks view count
+- You can remove it later if you no longer want it public
+
+### Managing Shareable Pages
+
+1. Open the sermon or your shareables list
+2. Review the active pages you created
+3. Copy the link again, open the public page, or delete it
+
 ## Shareable Links
 
 Generate links to share content with others.
@@ -74,34 +110,30 @@ Generate links to share content with others.
 1. Open your content
 2. Click **"Share"**
 3. Choose sharing options:
-   - Anyone with link
-   - Specific email addresses
-   - Password protected
-4. Set expiration (optional)
-5. Click **"Create Link"**
-6. Copy and share the link
+   - Public page
+   - Password-protected page
+4. Create the link
+5. Copy and share it
 
 ### Share Link Settings
 
 | Option | Description |
 |--------|-------------|
 | Public | Anyone with the link can view |
-| Private | Only invited emails can access |
-| Password | Requires password to view |
-| Expiring | Link stops working after set date |
+| Password | Requires a password to open |
 
 ### Managing Share Links
 
-1. Go to **Settings > Share Links**
-2. See all active links
-3. Revoke access
-4. Modify permissions
-5. View access statistics
+1. Open your shareables area
+2. See all active pages
+3. Revoke access by deleting the page
+4. View access statistics
 
 ### What Can Be Shared
 
 - Sermon transcripts
 - Generated content (newsletters, blogs)
+- Carousel posts
 - Viral moment videos
 - Audiograms
 - Books
@@ -202,11 +234,11 @@ Download in platform-specific formats:
 
 ### How long do share links last?
 
-By default, share links don't expire. Set an expiration date if you want temporary access.
+They stay available until you remove the shareable page.
 
 ### Can I see who accessed a share link?
 
-Yes, view access statistics in **Settings > Share Links**. See access count, dates, and (if logged in) who viewed.
+You can see page view counts and recent access activity from your shareables area.
 
 ### What's the maximum file size for export?
 

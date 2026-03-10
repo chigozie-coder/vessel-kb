@@ -91,6 +91,29 @@ Vessel transforms your sermon into dozens of different content types—blogs, ne
 
 **Best for:** Daily social content, sermon promotion, engagement
 
+### Carousel Posts
+
+**What it is:** A swipe-ready carousel built from one sermon, with structured slides and an AI-designed visual direction.
+
+**Typical length:** 6-10 slides
+**Point cost:** 4 points
+
+**What's included:**
+- Slide-by-slide structure
+- Main title and supporting captions
+- AI-generated HTML/CSS render package for design preview
+- Sermon-rooted copy for Instagram or similar social platforms
+
+**How to generate:**
+1. Open your sermon
+2. Choose **Create Content**
+3. Select **Carousel**
+4. Pick a design direction or template
+5. Add any guidance for the emphasis you want
+6. Click **Generate**
+
+**Best for:** Instagram carousels, sermon takeaways, save-worthy teaching sequences
+
 ### Twitter/X Threads
 
 **What it is:** A multi-post thread summarizing your sermon's key points.
